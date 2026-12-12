@@ -21,7 +21,7 @@ hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit"))    -- dwindle only
 hl.bind(mainMod .. " + F", hl.dsp.exec_cmd(prog.browser))
 hl.bind(mainMod .. " + SHIFT + F", hl.dsp.exec_cmd(prog.browser .. " --private-window"))
 hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("hyprlock"))
-
+hl.bind(mainMod .. " + W", hl.dsp.window.fullscreen({ action = "toggle"}))
 
 -- Move focus with mainMod + arrow keys
 hl.bind(mainMod .. " + left",  hl.dsp.focus({ direction = "left" }))
